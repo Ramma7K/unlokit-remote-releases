@@ -12,4 +12,4 @@ After the first install, the app tells you when a new version is ready and insta
 
 ## Connect to your car
 
-Open **Unlokit Cockpit → Phone** in the car, then scan the code with the app.
+In the car, open **Settings → Phone remote → Pair a phone**, then scan the code with the app, or type the six digits.
